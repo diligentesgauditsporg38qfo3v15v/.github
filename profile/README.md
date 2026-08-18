@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats Diligent ESG Audits Paid sends to other tools.
 
-[![Download Diligent ESG Audits Paid](https://img.shields.io/badge/Download-Diligent_ESG_Audits_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Diligent ESG Audits Paid](https://img.shields.io/badge/Download-Diligent_ESG_Audits_Paid-blueviolet)](https://harriet13smart.github.io/.github/Diligent-ESG-Audits)
 
 ---
 
